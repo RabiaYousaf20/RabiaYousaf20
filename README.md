@@ -1,22 +1,4 @@
-Hi, I'm Rabia Yousaf 👋
 
-Computer Science student at COMSATS University Islamabad, Lahore Campus, with an interest in Artificial Intelligence, Software Development, Web Development, and UI/UX Design.
-
-Current Focus
-Building AI-powered applications and software solutions
-Exploring Machine Learning, LLMs, and modern web technologies
-Strengthening problem-solving and software engineering skills
-
-Technical Skills
-Python
-Java
-C++
-Object-Oriented Programming
-Machine Learning
-
-Connect With Me
-LinkedIn: www.linkedin.com/in/rabia-yousaf-bb24153a4
-Email: rabiaayousaf2005@gmail.com
 
 # 💫 About Me:
 Hi, I'm Rabia Yousaf 👋<br><br>Computer Science student at COMSATS University Islamabad, Lahore Campus, with an interest in Artificial Intelligence, Software Development, Web Development, and UI/UX Design.<br><br>Current Focus<br>Building AI-powered applications and software solutions<br>Exploring Machine Learning, LLMs, and modern web technologies<br>Strengthening problem-solving and software engineering skills<br><br>Technical Skills<br>Python<br>Java<br>C++<br>Object-Oriented Programming<br>Machine Learning<br><br>Connect With Me<br>LinkedIn: www.linkedin.com/in/rabia-yousaf-bb24153a4<br>Email: rabiaayousaf2005@gmail.com
